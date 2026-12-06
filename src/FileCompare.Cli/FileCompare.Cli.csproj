@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>filecompare-cli</AssemblyName>
+    <RootNamespace>FileCompare.Cli</RootNamespace>
+    <Version>0.1.0</Version>
+    <Product>FileCompare</Product>
+    <Company>DGR – ICT GRC Consulting</Company>
+    <InvariantGlobalization>false</InvariantGlobalization>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\FileCompare.Core\FileCompare.Core.csproj" />
+  </ItemGroup>
+
+  <!-- file di lingua esterni, modificabili: copiati in lang\ accanto all'eseguibile -->
+  <ItemGroup>
+    <None Include="..\..\lang\*.json" Link="lang\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" ExcludeFromSingleFile="true" />
+  </ItemGroup>
+
+</Project>
